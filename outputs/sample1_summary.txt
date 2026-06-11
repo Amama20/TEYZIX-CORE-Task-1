@@ -1,0 +1,1 @@
+teyzix internship program task 1 ai-powered document summarization system sample document used demonstrate summarization capabilities system contains multiple sentences repeated information key points extract

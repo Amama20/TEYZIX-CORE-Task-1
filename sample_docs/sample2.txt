@@ -1,0 +1,3 @@
+This is another sample document for TEYZIX Internship Task 1.
+It contains multiple paragraphs and sentences to test the summarization logic.
+The system should correctly identify important sentences and generate a concise summary.

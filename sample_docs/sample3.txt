@@ -1,0 +1,3 @@
+Third sample document for the AI-Powered Document Summarization system.
+This document is slightly longer to demonstrate handling of larger text inputs.
+Key points should be extracted based on sentence importance and TF-IDF scoring.

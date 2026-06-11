@@ -1,0 +1,3 @@
+TEYZIX Internship Program Task 1: AI-Powered Document Summarization System.
+This is a sample document used to demonstrate the summarization capabilities of the system.
+It contains multiple sentences, some repeated information, and key points to extract.

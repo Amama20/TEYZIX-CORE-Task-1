@@ -1,0 +1,3 @@
+Fourth document demonstrating the summarization system capabilities.
+Contains repeated sentences, important keywords, and varied sentence structures.
+The extractive summary should reflect the key information without redundancy.
