@@ -1,1 +1,1 @@
-another sample document teyzix internship task 1 contains multiple paragraphs sentences test summarization logic system correctly identify important sentences generate concise summary
+This includes removing common stopwords, converting all words to lowercase, and tokenizing the text into individual words and sentences.

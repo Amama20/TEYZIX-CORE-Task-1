@@ -1,3 +1,2 @@
 Third sample document for the AI-Powered Document Summarization system.
-This document is slightly longer to demonstrate handling of larger text inputs.
-Key points should be extracted based on sentence importance and TF-IDF scoring.
+The system selects the most relevant sentences to create an extractive summary. Each sentence is scored according to how many high-frequency and significant words it contains. The top sentence or sentences are then compiled to form a concise summary that captures the essence of the original document.

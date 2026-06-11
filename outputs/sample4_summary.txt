@@ -1,1 +1,2 @@
-fourth document demonstrating summarization system capabilities contains repeated sentences important keywords varied sentence structures extractive summary reflect key information without redundancy
+Fourth document demonstrating the summarization system capabilities.
+By automating summarization, the system reduces human error and ensures consistency across multiple documents.

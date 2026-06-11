@@ -1,3 +1,2 @@
 Fourth document demonstrating the summarization system capabilities.
-Contains repeated sentences, important keywords, and varied sentence structures.
-The extractive summary should reflect the key information without redundancy.
+By automating summarization, the system reduces human error and ensures consistency across multiple documents. This is especially useful for organizations that handle large volumes of information and need quick, reliable summaries for decision-making.

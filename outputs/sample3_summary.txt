@@ -1,1 +1,2 @@
-third sample document ai-powered document summarization system document slightly longer demonstrate handling larger text inputs key points extracted based sentence importance tf-idf scoring
+Third sample document for the AI-Powered Document Summarization system.
+The system selects the most relevant sentences to create an extractive summary.

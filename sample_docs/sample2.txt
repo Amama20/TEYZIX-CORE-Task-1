@@ -1,3 +1,2 @@
 This is another sample document for TEYZIX Internship Task 1.
-It contains multiple paragraphs and sentences to test the summarization logic.
-The system should correctly identify important sentences and generate a concise summary.
+Before summarization, the text is preprocessed. This includes removing common stopwords, converting all words to lowercase, and tokenizing the text into individual words and sentences. This step helps the system accurately determine the importance of each sentence based on word frequency.

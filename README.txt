@@ -15,3 +15,7 @@ Dependencies:
 - spacy
 - PyPDF2
 - scikit-learn
+
+Bonus Feature: Streamlit UI for live summarization can be activated by running:
+    streamlit run main.py -- "streamlit"
+This demonstrates the live browser summarization without adding extra files.
